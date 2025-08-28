@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <meta name="description"
+        content="Ponte en contacto con AetherCubix. Estamos aquí para ayudarte con cualquier pregunta sobre nuestros productos y servicios.">
+
+    <!-- Preconnect para optimización -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://assets.codepen.io/16327/MorphSVGPlugin3.min.js"></script>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LF14S5ZVZF"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-LF14S5ZVZF');
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/128/613/613962.png" />
+</head>
+
+<body>
+    <!-- Fondo animado -->
+    <div class="animated-background">
+        <div class="floating-cube"></div>
+        <div class="floating-cube"></div>
+        <div class="floating-cube"></div>
+    </div>
+
+    <!-- Navegación fija -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-cube"></i>
+                <span>AetherCubix</span>
+            </div>
+
+            <!-- Menú de navegación -->
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="sobre-nosotros.html" class="nav-link">Sobre Nosotros</a></li>
+                <li><a href="productos.html" class="nav-link">Productos</a></li>
+                <li><a href="aprende.html" class="nav-link">Aprende</a></li>
+                <li><a href="contacto.html" class="nav-link active">Contacto</a></li>
+            </ul>
+
+            <!-- Botón hamburguesa para móvil -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contact-section page-section">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Contacto</h1>
+                <p class="section-subtitle">¿Tienes preguntas? Estamos aquí para ayudarte</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Dirección</h4>
+                            <p>4 Avenida 220-286<br>Chimaltenango, Chimaltenago</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Teléfono</h4>
+                            <p><a href="https://wa.me/48402113" target="_blank" class="whatsapp-link">+502
+                                    9899-5578</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@ethercubix.me</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Horario</h4>
+                            <p>Lun - Vie: 9:00 - 18:00<br>Sáb: 10:00 - 14:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-hashtag"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Redes Sociales</h4>
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                                <a href="#" class="social-link"><i class="fa-brands fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Formulario de contacto -->
+                <form class="contact-form" id="contactForm" name="contacto" method="POST" data-netlify="true"
+                    data-netlify-honeypot="bot-field" netlify-recaptcha>
+                    <!-- Honeypot anti-spam -->
+                    <input type="hidden" name="form-name" value="contacto">
+                    <p style="display:none">
+                        <label>¡No rellenes esto! <input name="bot-field"></label>
+                    </p>
+
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required>
+                        <label for="name">Nombre completo</label>
+                        <span class="form-line"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Correo electrónico</label>
+                        <span class="form-line"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone">
+                        <label for="phone">Teléfono (opcional)</label>
+                        <span class="form-line"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject" class="fixed-label">Asunto</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Selecciona un tema</option>
+                            <option value="general">Consulta general</option>
+                            <option value="product">Información de producto</option>
+                            <option value="support">Soporte técnico</option>
+                            <option value="wholesale">Ventas al por mayor</option>
+                        </select>
+                    </div>
+
+
+
+
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <label for="message">Mensaje</label>
+                        <span class="form-line"></span>
+                    </div>
+
+                    <!-- Captcha -->
+                    <div data-netlify-recaptcha="true"></div>
+
+                    <button type="submit" class="button" id="animatedSendBtn">
+                        <svg class="btn-layer" viewBox="0 0 140 100">
+                            <path
+                                d="M136,77.5c0,0-11.7,0-12,0c-90,0-94.2,0-94.2,0s-10.8,0-25.1,0c-0.2,0-0.8,0-0.8,0c-2.2,0-4-1.8-4-4v-47  c0-2.2,1.8-4,4-4c0,0,0.6,0,0.9,0c39.1,0,61.1,0,61.1,0s3,0,69.1,0c0.2,0,0.9,0,0.9,0c2.2,0,4,1.8,4,4v47  C140,75.7,138.2,77.5,136,77.5z" />
+                        </svg>
+                        <svg class="plane">
+                            <use xlink:href="#plane" />
+                        </svg>
+                        <ul>
+                            <li>Enviar</li>
+                            <li>¡Enviado!</li>
+                        </ul>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Seccion Mapa -->
+            <div class="map-section" style="margin: 2rem 0;">
+                <h3>¿Dónde estamos?</h3>
+                <div style="width:100%; max-width: 100%; height: 350px; border-radius: 12px; overflow: hidden;">
+                    <iframe width="100%" height="350" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-90.82303228217115%2C14.660895535169204%2C-90.82103228217115%2C14.662895535169204&amp;layer=mapnik&amp;marker=14.661895535169204,-90.82203228217115"
+                        style="border: 1px solid #ccc"></iframe>
+                </div>
+            </div>
+
+            <!-- Sección de FAQ -->
+            <div class="faq-section">
+                <h3>Preguntas Frecuentes</h3>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h4>¿Cuánto tiempo tarda el envío?</h4>
+                        <p>Los envíos dentro de Guatemala tardan entre 24-48 horas. Para envíos internacionales, el
+                            tiempo
+                            puede variar entre 3-7 días laborables.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>¿Ofrecen garantía en los productos?</h4>
+                        <p>Sí, todos nuestros cubos tienen garantía de 1 año contra defectos de fabricación. También
+                            ofrecemos 30 días para devoluciones.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>¿Tienen tienda física?</h4>
+                        <p>Actualmente somos una tienda online, pero puedes visitarnos en nuestras oficinas en
+                            Chimaltenago
+                            con cita previa.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>¿Organizan competiciones?</h4>
+                        <p>Sí, organizamos eventos y competiciones regulares. Síguenos en redes sociales para estar al
+                            día de próximos eventos.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>¿Puedo recoger mi pedido en persona?</h4>
+                        <p>Sí, puedes coordinar la recogida de tu pedido en nuestras oficinas de Chimaltenango.
+                            Contáctanos para agendar una cita y asegurarte de que tu pedido esté listo.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>¿Qué métodos de pago aceptan?</h4>
+                        <p>Aceptamos pagos con tarjeta de crédito, débito, transferencias bancarias y pagos en efectivo
+                            al momento de la entrega en Chimaltenango.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-cube"></i>
+                        <span>AetherCubix</span>
+                    </div>
+                    <p>Tu tienda de confianza para cubos Rubik y puzzles 3D. Calidad garantizada y envío rápido.</p>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Productos</h4>
+                    <ul>
+                        <li><a href="productos.html">Cubos 2x2</a></li>
+                        <li><a href="productos.html">Cubos 3x3</a></li>
+                        <li><a href="productos.html">Cubos 4x4</a></li>
+                        <li><a href="productos.html">Megaminx</a></li>
+                        <li><a href="productos.html">Pyraminx</a></li>
+                        <li><a href="productos.html">Accesorios</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Soporte</h4>
+                    <ul>
+                        <li><a href="contacto.html">Centro de Ayuda</a></li>
+                        <li><a href="#">Envíos y Devoluciones</a></li>
+                        <li><a href="#">Garantía</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                        <li><a href="contacto.html">FAQ</a></li>
+                        <li><a href="aprende.html">Tutoriales</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Suscríbete para recibir ofertas exclusivas y novedades</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu email" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <span>&copy; 2025 AetherCubix. Todos los derechos reservados.</span>
+                    <div class="legal-links">
+                        <a href="#">Política de Privacidad</a>
+                        <a href="#">Términos de Servicio</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón scroll to top -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script type="module" src="/scripts/main.js"></script>
+
+    <!-- SVG para el botón animado -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100" id="btn-layer" preserveAspectRatio="none">
+            <path
+                d="M133,77.5H7c-3.9,0-7-3.1-7-7v-41c0-3.9,3.1-7,7-7h126c3.9,0,7,3.1,7,7v41C140,74.4,136.9,77.5,133,77.5z" />
+        </symbol>
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 26" id="plane" preserveAspectRatio="none">
+            <path
+                d="M5.25,15.24,18.42,3.88,7.82,17l0,4.28a.77.77,0,0,0,1.36.49l3-3.68,5.65,2.25a.76.76,0,0,0,1-.58L22,.89A.77.77,0,0,0,20.85.1L.38,11.88a.76.76,0,0,0,.09,1.36Z" />
+        </symbol>
+    </svg>
+</body>
+
+</html>

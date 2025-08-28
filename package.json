@@ -1,0 +1,31 @@
+{
+  "name": "vite-starter",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "vite": "^5.4.19"
+  },
+  "description": "## 📄 Descripción",
+  "main": "main.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wilsoon77/project-rubik.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/wilsoon77/project-rubik/issues"
+  },
+  "homepage": "https://github.com/wilsoon77/project-rubik#readme",
+  "dependencies": {
+    "appwrite": "^19.0.0"
+  }
+}
